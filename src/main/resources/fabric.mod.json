@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mace-dive-only",
+  "version": "${version}",
+  "name": "Mace Dive Only",
+  "description": "Meteor addon that registers only the Mace Dive module.",
+  "authors": [
+    "lev_usach"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "dev.levusach.macediveonly.MaceDiveOnlyAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "120,170,255",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=${java_version}",
+    "minecraft": "${minecraft_version}",
+    "meteor-client": "*"
+  }
+}
