@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "mace-dive-only",
   "version": "${version}",
-  "name": "Mace Dive Only",
-  "description": "Meteor addon that registers only the Mace Dive module.",
+  "name": "levusach's meteor client",
+  "description": "Meteor addon with Mace Dive.",
   "authors": [
     "lev_usach"
   ],

@@ -1,6 +1,6 @@
-# mace dive only
+# levusach's meteor client
 
-отдельный meteor addon, в котором есть только `Mace Dive`.
+отдельный meteor addon, в котором есть `Mace Dive`.
 
 ## установка
 
@@ -15,7 +15,7 @@
 
 ```text
 meteor-client-*.jar
-mace-dive-only-0.1.0.jar
+levusachs-meteor-client-0.1.0.jar
 ```
 
 запускаешь игру, открываешь meteor gui, заходишь в `Combat` и включаешь `Mace Dive`.
@@ -29,7 +29,7 @@ mace-dive-only-0.1.0.jar
 готовый jar будет тут:
 
 ```text
-build/libs/mace-dive-only-0.1.0.jar
+build/libs/levusachs-meteor-client-0.1.0.jar
 ```
 
 ## что делает

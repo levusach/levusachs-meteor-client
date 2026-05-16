@@ -16,4 +16,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "mace-dive-only-addon"
+rootProject.name = "levusachs-meteor-client"
